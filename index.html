@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Complaint Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Complaint Management System</h1>
+        <p>Submit and Track Your Complaints</p>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Submit a Complaint</h2>
+
+            <form id="complaintForm">
+                <input type="text" id="name"
+                    placeholder="Enter Your Name" required>
+
+                <input type="text" id="subject"
+                    placeholder="Complaint Subject" required>
+
+                <textarea id="description"
+                    placeholder="Describe Your Complaint"
+                    required></textarea>
+
+                <button type="submit">Submit Complaint</button>
+            </form>
+
+            <p id="message"></p>
+        </section>
+
+        <section class="card">
+            <h2>All Complaints</h2>
+            <button id="loadComplaints">View Complaints</button>
+            <div id="complaintList"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
